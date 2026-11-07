@@ -96,3 +96,9 @@ DE の解 (⿻ 記号挿入) は、**文字記号そのものを翻訳の道具�
 - ⿻ 記号が翻訳戦略の一部として活用される pattern は、本書著者 (Tang / Weyl) が意図して設計したものか、それとも翻訳者が偶然見出した affordance か
 - 「discursive convention による block」は言語間で本来不可視 (一言語内では「自然」に見える) で、cross-language comparison でしか発見できない。本 wiki 森が捕まえやすい種類の差異
 - 同じく Habermas を読む他言語 (ja / zh-tw) は「複数の公共圏」を素直に翻訳できているのか、それとも同じ block を別の方法で経験しているのか
+
+## Updates
+
+- 2026-11-07: 4-2 章題の単数形と、ドイツ語で複数形を使えるかを区別する。章題は単数の Öffentlichkeit だが、同じ版の p.191 の本文・p.203 の節題・p.204 の定義文は複数形の ⿻ Öffentlichkeiten を使う。章題が単数であること自体はこの用例と両立する。一方、本ページの「文法が表現できない pluralization」という説明は、複数形を文法的に正規とする節と食い違い、保存原典の用例とも合わない。章題が単数である理由を Habermas の伝統に帰す翻訳者の証言は確認できていない。（根拠: 親 e49db51、DE 3792b69 の wiki/sources/Pluralität-Buch.md:20（2026-03-20 公開 PDF）・wiki/log.md:12-15、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-de/raw/pluralitat-german.txt:8018・8193・8713・8747。）
+- 2026-11-07: 「納得」を「文法的に表現できない」例にした箇所は、単一の対応語の欠落と文法上の表現不能を混同している。研究ノートには英語での説明文と文脈別の訳し分けがあり、英語で説明できないという意味ではない。（根拠: 親 5767d9e、[[nattoku-research-notes]]:44-56、/Users/nishio/plurality-llm-wiki/raw/nattoku-en-explanation.md:9・127-138。）
+- 2026-11-07: 関連表の JA 行で japan-reverse-import を鈴木健の系譜と結びつけた説明も混同である。リンク先は安野貴博のブロードリスニングの事例を扱い、鈴木健の系譜は [[suzuki-ken-lineage]] が扱う。（根拠: 親 e49db51、[[japan-reverse-import]]:17・24、[[suzuki-ken-lineage]]:17-20。）

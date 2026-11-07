@@ -1,6 +1,6 @@
 ---
 type: analysis
-summary: correspondences.yaml に zh column を annotation として追加すると、ja-zh 対応 (39 件) は en-ja 対応 (23 件) より dense になる。さらに 11 件は ja-zh で漢字を直接共有しており、「漢字が二言語間の道になる」 (words-as-public-goods-lt) の経験的検証となる。
+summary: correspondences.yaml に zh column を annotation として追加すると、ja-zh 対応 (39 件) は en-ja 対応 (23 件) より dense になる。さらに 10 件は ja-zh で漢字を直接共有しており、「漢字が二言語間の道になる」 (words-as-public-goods-lt) の経験的検証となる。
 sources:
   - correspondences.yaml
   - words-as-public-goods-lt.md
@@ -38,9 +38,9 @@ ja-zh (39) は en-ja (23) より 70% 以上 dense。**hypothesis 支持**。
 
 ただし en-zh (37) も ja-zh (39) とほぼ同等。zh は en と ja のどちらにも (book bilingual の出版状況により) 直接接続している。en-ja が低いのは、JA-only post-book lineage (鈴木健 / 安野貴博 / デジタル民主主義 2030) に EN 対応がないことが主因で、これは book bilingual 構造ではなく **JA コミュニティの post-book 拡張** が引き起こす asymmetry。
 
-## より強い観察: 直接 kanji-bridge の 11 事例
+## より強い観察: 直接 kanji-bridge の 10 事例
 
-count density ではなく、ja-zh の language distance を見ると、11 entries で漢字が直接 bridge となっている (新字体↔繁體字の字形差を許容):
+count density ではなく、ja-zh の language distance を見ると、10 entries で漢字が直接 bridge となっている (新字体↔繁體字の字形差を許容):
 
 | ja | zh | 字形差 |
 |---|---|---|
@@ -77,7 +77,7 @@ count density ではなく、ja-zh の language distance を見ると、11 entri
 
 LT の主張は単に「ja-zh の漢字共有がある」ではなく、**翻訳者がその bridge を採るかどうかは選択** という point を含意していた。本実験はそれを確認する:
 
-1. **available な漢字経路** が ja-zh 間に多数存在することは確認 (11 事例 + 名前部分一致多数)
+1. **available な漢字経路** が ja-zh 間に多数存在することは確認 (10 事例 + 名前部分一致多数)
 2. **翻訳者の選択** によりその経路は採られたり採られなかったりする
 3. **結果として deposit される語彙** は zh-shared kanji (多元投票, 社会市場, …) と en-loaned katakana (クアドラティック投票, デジタル民主主義, …) が混在する
 
@@ -96,7 +96,7 @@ LT の主張は単に「ja-zh の漢字共有がある」ではなく、**翻訳
 LT のテーゼは support された:
 
 - **(a) ja-zh は en-ja より dense** (本 registry で 39 vs 23、約 70% 増)
-- **(b) 漢字経路は available だが選択的** (11 entries で直接 kanji bridge、しかし山形浩生は概念ごとに ZH 経路 / EN 経路を curate)
+- **(b) 漢字経路は available だが選択的** (10 entries で直接 kanji bridge、しかし山形浩生は概念ごとに ZH 経路 / EN 経路を curate)
 - **(c) en の void が ja-zh で埋まる構造** (數位 / 分人 / 玉山 など)
 
 ## Open Questions
@@ -106,5 +106,8 @@ LT のテーゼは support された:
 - en-zh 経路の density (37 件) は ja-zh (39 件) とほぼ同じ。LT は「zh→ja の bridge」を主軸に論じたが、本実験は「zh が hub になり en/ja の両方を bridge する」ハブ構造を示唆する。ko 列を追加したらどうなるか
 
 ## Updates
+
+- 2026-11-07: 漢字共有の件数を 11 から 10 に訂正した。表の 11 行のうち PICSY はラテン字の同 acronym で、漢字共有ではない。玉山は共通根を数えた事例である。表の行数と文字共有の種類を分ける。（根拠: 親 e8f7e54、本ページ:47-57、correspondences.yaml:246-248。）
+- 2026-11-07: 「平野啓一郎が日本語で coined、鈴木健が拡張した」という説明を訂正する。本書脚注が参照するのはドゥルーズの概念を鈴木健が政治的に拡張した系譜である。JA の分人ページは平野の用法を別の文脈として記す。この根拠では日本語の「分人」の造語者までは確定できないため、元の本文を残してここに訂正を記録する。（根拠: 親 e8f7e54、[[plural-voting-lineages]]:17、JA db3ff68 の wiki/concepts/分人.md:12・33、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-ja/raw/PLURALITY_Japanese.txt:9836-9841。）
 
 - 2026-11-07: Open Questions の元項目を現状更新した。ZH 子 wiki は既に populate 済み。現 registry の ja–zh-tw 39行、en–zh-tw 37行は双方の概念ページが存在する。初期 annotation からの件数変化はこの2組ではないが、registry 未登録の ZH ページが18本あり、ZH-only を registry に反映して比較する課題は残る。未登録を言説の void と判定しない。（根拠: ZH 1ed5ae5・16398af（2026-05-28）、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-zh-tw/wiki/log.md:6・9・54・67・78（当時の作業記録）。correspondences.yaml と ZH@16398af の wiki/concepts との読み取り照合（71本中18本未登録）；現 registry の non-null 両側に実ファイルがあるかを再計数。）旧項目: `plurality-llm-wiki-zh-tw` 子 wiki を実際に populate した場合、本 annotation 由来の density 推定はどう変わるか。zh-tw コミュニティ独自の post-book 拡張 (本書中文版以降の議論) が登場すれば、zh-tw-only エントリも発生するはず

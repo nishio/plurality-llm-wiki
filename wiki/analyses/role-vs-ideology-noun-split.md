@@ -26,7 +26,7 @@ sources:
 
 ## なぜ価値ある観察か
 
-JA wiki の構造は **テクノクラート についての議論 (彼らはなぜそう考えるか、誰がそうか) と テクノクラシー についての議論 (この ideology の論理構造、批判点) を構造的に separable にする**。実際に既存ページの本文を見ると、JA の `テクノクラート` page は人物例 (ピーター・ティール、サム・アルトマン 等の JA wiki entity ページ参照) の議論を中心とし、`テクノクラシー` は ideology の論理構造の議論を中心としている。
+JA wiki の構造は **テクノクラート についての議論 (彼らはなぜそう考えるか、誰がそうか) と テクノクラシー についての議論 (この ideology の論理構造、批判点) を構造的に separable にする**。実際に既存ページの本文を見ると、JA の `テクノクラート` page は人物例 (サム・アルトマン、リード・ホフマン 等の JA wiki entity ページ参照) の議論を中心とし、`テクノクラシー` は ideology の論理構造の議論を中心としている。
 
 EN の `Technocracy` page は両方を兼ねるため、page の navigation が概念分析と人物分析の混合になる。
 
@@ -43,5 +43,7 @@ EN の `Technocracy` page は両方を兼ねるため、page の navigation が�
 - zh-tw wiki では技術官僚 / 技術專家治理、自由意志主義者 / 自由意志主義が別ページになった。韓国語でも同様の役割名 / 思想名の split が起こるかは未確認。
 
 ## Updates
+
+- 2026-11-07: テクノクラートの人物例にピーター・ティールを挙げた名前の誤記を訂正した。参照先はアルトマン・ホフマンらを挙げ、ティールはリバタリアン側の例である。（根拠: 親 82db33d、JA f8417ce の wiki/concepts/テクノクラート.md:24・リバタリアン.md:22、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-ja/raw/PLURALITY_Japanese.txt:13247-13250。）
 
 - 2026-11-07: Open Questions の元項目を現状更新した。ZH では役割名と思想名の別ページ化が実施された。ko の比較は未実施なので、二言語をまとめて閉じない。（根拠: ZH 16398af（2026-05-28）の追加ファイル、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-zh-tw/wiki/concepts/技術官僚.md:14・25、自由意志主義者.md:14・35。ko 子 wiki はローカルに存在しない。）旧項目: 中国語 / 韓国語版でも同様の split が起こるか? (一般に CJK は role noun と ideology noun を別字熟語にする傾向がある)

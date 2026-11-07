@@ -106,6 +106,10 @@ sources:
 
 ## Updates
 
+- 2026-11-07: 2026-05-29 追記の「nachvollziehbar が 納得 core に最も近い」は、その後の研究ノートで精密化されている。nachvollziehbar が覆うのは理解の道筋を辿れる構造で、納得の acceptance まで一語で覆うとはしない。旧記述はこの精密化前の記録として読む。（根拠: 親 d8bfc6b → 5767d9e（2026-06-02）、[[nattoku-research-notes]]:165、[[nattoku-translation-vs-native]]:114-123、/Users/nishio/plurality-llm-wiki/raw/nachvollziehbar-and-nattoku.md:141-158。）
+- 2026-11-07: Habermas による複数化 block の追記について、4-2 章題は単数だが、保存された同じドイツ語版は節題と本文で複数形 Öffentlichkeiten を使用している。「非標準的」とする旧追記は、本文で複数形を使っていないという記述ではない。単数章題は確認できるが、Habermas をその原因とする証言は未確認。（根拠: 親 e49db51、DE 3792b69 の取得記録、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-de/raw/pluralitat-german.txt:8018・8713・8747、[[habermas-blocks-pluralization]] の今回の Updates。）
+- 2026-11-07: 2026-05-28 追記の分類表の「文法的 void」の例である納得は、単一の対応語がないという語彙の問題であり、英語で文法的に説明不能という意味ではない。文脈別の訳し分けと説明文が研究ノートにある。（根拠: 親 5767d9e、[[nattoku-research-notes]]:44-56、/Users/nishio/plurality-llm-wiki/raw/nattoku-en-explanation.md:9・127-138。）
+
 ### 2026-05-28: connotation asymmetry — LT 仮説の再帰的事例
 
 本 wiki 森自身の README を書く過程で、LT が論じた「言語間の semantic asymmetry」の新たな形が顕在化した: **同じ notion をラベリングする語が、言語ごとに違う connotative load を背負う**。

@@ -17,7 +17,7 @@ zh-tw 子 wiki の populate 中に観察された翻訳戦略を 3 つに分類�
 英語の構造を漢字熟語に直接対応させる standard 戦略。Plurality 本中文版の章タイトルや一般概念で広く用いられる。
 
 例:
-- Plural Voting → **多元投票** (en と ja と zh-tw で完全同字)
+- Plural Voting → **多元投票** (ja と zh-tw で完全同字)
 - Quadratic Voting → **平方投票** (quadratic = 平方)
 - Quadratic Funding → **平方融資**
 - Liquid Democracy → **流動民主**
@@ -93,3 +93,7 @@ JA の支配的 (dominant) 戦略はカタカナ化 (音訳の variant、外来�
 - 3 戦略が「同じ概念」に同時適用可能な場合 (例: Civic AI の zh-tw 訳に直訳 (公民 AI) と同音置換 (仁工智慧) の両方が成立する) どちらが community に定着するか。観察対象
 - 戦略 5 (音訳) が中文圏で採られにくい理由 — 漢字の表意性が strong すぎて pure phonetic 化への pressure が低い? 仏教用語のような大規模翻訳事業が無い限り音訳路線は採られにくいか
 - 第 6 戦略があり得るか? 例: 字義の上位概念で抽象化する、native 既存語に強引に押し込める、等
+
+## Updates
+
+- 2026-11-07: 多元投票の「完全同字」の対象から en を除いた。漢字を共有するのは ja と zh-tw で、英語は Plural Voting / Plural-Voting である。（根拠: 親 d066682、correspondences.yaml:103-107、[[kanji-as-ja-zh-bridge]]:47・59。）

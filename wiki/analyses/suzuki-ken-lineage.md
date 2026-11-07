@@ -15,7 +15,7 @@ sources:
 | JA concept | 性質 |
 |---|---|
 | `なめらかな社会とその敵` | 鈴木健 (2013) の著書そのもの。Plurality 本日本語版で「双子の書籍」と位置付けられた |
-| `分人` | 平野啓一郎 → 鈴木健経由で本書日本語版 5-6 多元投票の脚注に取り込まれた概念 |
+| `分人` | ジル・ドゥルーズ → 鈴木健経由で本書日本語版 5-6 多元投票の脚注に取り込まれた概念 |
 | `分人民主主義` | 分人を基礎にした民主主義思想 |
 | `PICSY` | 鈴木健の貨幣システム |
 
@@ -39,6 +39,8 @@ EN だけを navigate する読者は、本書日本語版で Plurality に組�
 - 「Plurality は鈴木健的なめらかさを含むのか」は引き続き未決。EN の Nameraka-Society にも、Plurality の前駆・代案・補完のどれとして読むかという問いがあり、JA だけに閉じた論点ではなくなった。
 
 ## Updates
+
+- 2026-11-07: 分人の系譜の人物名を平野啓一郎からジル・ドゥルーズへ訂正した。本書脚注はドゥルーズの概念を鈴木健が政治的に拡張したと記す。平野の用法とこの系譜を混同しない。（根拠: 親 82db33d、[[plural-voting-lineages]]:17、JA db3ff68 の wiki/concepts/分人.md:12、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-ja/raw/PLURALITY_Japanese.txt:9836-9841。）
 
 - 2026-11-07: Open Questions の元項目を閉じた。EN に鈴木健の系譜は実際に入り、更新されたページが特定できる。Plural-Voting/Liquid-Democracy、Social-Markets、The-Lost-Dao が更新され、Nameraka-Society と Ken-Suzuki が新設された。Plurality 定義ページそのものを鈴木の射程に合わせて変更したという証拠はない。（根拠: EN 4470272（2026-05-27）の差分と追加ファイル一覧。/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-en/wiki/concepts/Plural-Voting.md:53、Social-Markets.md:53、Nameraka-Society.md:41、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-en/wiki/entities/Ken-Suzuki.md:11。/Users/nishio/plurality/contents/english/3-3-the-lost-dao.md:153・163・171（追加を辿る git log -S は086b835、2024-12-24）。）旧項目: もし鈴木健 lineage が EN 側に逆輸入されたら、どの EN concept page が更新されるか? `Plural-Voting` の系譜記述、`Social-Markets` の貨幣設計、`Plurality` 概念定義のいずれもが影響を受けうる
 - 2026-11-07: Open Questions の元項目を現状更新した。EN にも、なめらかな社会が Plurality の前駆・代案・補完のどれかという未決の問いができている。JA だけの問いと読む前提を改める。包含の答え自体は未決。（根拠: EN 4470272（2026-05-27）、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-en/wiki/concepts/Nameraka-Society.md:67・71。）旧項目: 「Plurality は鈴木健的なめらかさを含むのか」という問いは、JA 側の運用上 ja-distinctive な question であり EN 側からは生じにくい

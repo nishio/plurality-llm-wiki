@@ -164,7 +164,7 @@ raw_sources:
 
 DE は「partial coverage」だが構造的に違う部分を覆っている。「nachvollziehbar が 納得 core に最も近い」という以前の表現は不正確で、より精密には「**納得 の retrace 構造を carve するが、acceptance 構造は carve しない**」。
 
-つまり 4 言語のどれも 納得 を一語で carve していない。日本語は **retrace + acceptance を一語に統合した稀な carving** を持つ。
+つまり日本語以外の 3 言語は、どれも 納得 を一語で carve していない。日本語は **retrace + acceptance を一語に統合した稀な carving** を持つ。
 
 詳細 [[nattoku-translation-vs-native]] に反映。
 
@@ -173,3 +173,7 @@ DE は「partial coverage」だが構造的に違う部分を覆っている。�
 - DE で 納得 の acceptance core により近いのは überzeugt sein / einleuchtend のどちらか? あるいは別語?
 - ZH で「想通了」は 納得 にかなり近いが文体的に口語寄り。書き言葉での equivalent は?
 - 韓国語 (ko) で 납득 (納得) は同字で輸入されている。Native ko デジタル民主主義言説で頻度はどうか?
+
+## Updates
+
+- 2026-11-07: 帰結の「4 言語のどれも」を「日本語以外の 3 言語は、どれも」に訂正した。直前の表は EN・zh・DE の比較であり、同じ段落後半および関連分析は日本語で一語に統合されることを述べている。（根拠: 親 5767d9e、本ページ:159-167、[[nattoku-translation-vs-native]]:139-142、/Users/nishio/plurality-llm-wiki/raw/nattoku-en-explanation.md:127-138。）

@@ -24,7 +24,7 @@ sources:
 
 本 wiki 森の `wiki/analyses/` には 2026-05 末時点で 14 分析が蓄積された。これらを見渡し、観察された「cross-language carving 差異」の type を分類する。同時に、まだ観察されていない future type を列挙して、次の analysis の方向を示唆する。
 
-## 観察された 7 types
+## 観察された 8 types
 
 ### Type A: 概念境界の articulation 差
 
@@ -182,6 +182,11 @@ zh-tw と zh-cn の差、ja の関東 vs 関西 / 標準語 vs 方言、en の B
 - 2026-05-29 に Type N が追加された。さらに analysis を量的に拡張したとき（例: 100 本）、新 type が増えるのか、既存 type の細分化が中心になるのか。
 
 ## Updates
+
+- 2026-11-07: 見出しの分類数を 7 から 8 に訂正した。Type N が追加された後も旧見出しが残っていた。対象分析の当初の 14 本という記録と、分類の種類数は別である。（根拠: 親 e49db51（2026-05-29）が Type N と集計行を追加、本ページ:75・101-110、wiki/index.md:67。）
+- 2026-11-07: 「将来 zh-cn / ko / es / de 子 wiki を追加」のうち de は追加済み。残した本文は追加前の候補であり、現在の未追加言語の一覧ではない。（根拠: 親 3012d76（2026-05-28）、DE 3792b69、[[habermas-blocks-pluralization]]:17-24。）
+- 2026-11-07: Type N の japan-reverse-import の説明は、鈴木健の系譜と安野貴博の事例を混同している。[[japan-reverse-import]] は安野のブロードリスニングの逆輸入、鈴木健の 4 concept 群は [[suzuki-ken-lineage]] に記録される。鈴木健 / なめらかな社会の系譜の参照先は [[suzuki-ken-lineage]] とする。（根拠: 説明を追加した親 e49db51、本ページ:81・94・104、[[japan-reverse-import]]:17・24、[[suzuki-ken-lineage]]:17-20。）
+- 2026-11-07: Type N の DE 事例で「複数形になれない」とした説明の範囲を区別する。4-2 章題は単数だが、保存原典の節題と本文では複数形 Öffentlichkeiten が使われている。章題での不採用と、本文でも使えないことは同じではない。Habermas が章題の選択を引き起こしたかは未確認。（根拠: DE 3792b69 の取得記録、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-de/raw/pluralitat-german.txt:8018・8713・8747、[[habermas-blocks-pluralization]] の今回の Updates。）
 
 - 2026-11-07: Open Questions の元項目を閉じた。複数 type に属する実例が既に明記されている。仁工智慧のページが Type E と Type N の両方に登録され、相互排他でないことも本文に追記済み。Civic AI 形状ページの E への追加を決めたとは扱わない。（根拠: 親 e49db51（2026-05-29）の差分、wiki/analyses/carving-types-typology.md:80・87・104。）旧項目: 14 analysis のうち、複数 type に該当する page はあるか? 例えば [[civic-ai-cross-language-shapes]] は Type G (ingest shape) だが、translation 経路の差 (仁工智慧 採用) という Type E 要素も含む。type は mutually exclusive ではない
 - 2026-11-07: Open Questions の元項目を現状更新した。問いの後に Type N が追加されたため、「新 type はまだ現れていない」という読みを避ける。現在は analysis 17 本で、100 本規模の検証はしていない。（根拠: 親 e49db51（2026-05-29）、wiki/analyses/carving-types-typology.md:75。git ls-files wiki/analyses に対応する Markdown は17本。）旧項目: 本 typology を量的に拡張 (例: 100 analysis 蓄積後) すると、新 type が emerge するか、それとも既存 type の sub-divide のみが起きるか
