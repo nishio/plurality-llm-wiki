@@ -58,7 +58,7 @@ Wiki forest は:
 
 ## Open Questions
 
-- 「森」のメタファーは、各 wiki 間の interaction (栄養循環、共生関係) まで含意するか? 現状は単に「並存」しているだけで、cross-wiki の有機的 interaction は薄い。
+- 「森」のメタファーに各 wiki 間の interaction（栄養循環、共生関係）をどこまで含めるか。2026-09-30〜10-01 には複数 wiki を束ねて記述を照合し、Plurality の JA/EN wiki などの修正につなげる運用が行われた。この実績をメタファーのどこに位置づけるかは未決。
 - 木の数が増えた場合 (N 言語)、`correspondences.yaml` の row 単位の管理は scale するか? 言語別の dense / sparse な対応 pattern を可視化する別表現が要るかもしれない。
 
 ## Updates
@@ -86,3 +86,5 @@ Wiki forest は:
 両方が常に 0 の状態は **発展が止まっている兆候** とも読めて、定常的に少し非ゼロな方が健全。森が育っている証拠。
 
 `show_gaps.py` の label を「Dangling references」(壊れた参照のニュアンス) から「Pending pages」(register が先行している sparse 状態) に書き換えたのは、この understanding を tooling 側にも反映した変更 (parent commit `f483bd3`)。
+
+- 2026-11-07: Open Questions の元項目を現状更新した。wiki をまたぐ照合と、その結果による複数 wiki の修正という運用実績ができている。「単に並存」の現状記述を直す。森の比喩に共生まで含めるかという意味づけ自体は未決。（根拠: /Users/nishio/grasp-nishio/ の commit 5761c8f:LOG.md:748・752・755・758（2026-10-06、実施は2026-09-30〜10-01）。/Users/nishio/galleria-wiki/ の origin/main:raw/2026-09-30-forest-public-cross-wiki-audit.md:9・18・49（392de13、2026-09-30）；JA 0f85bc3・5ec0479（2026-10-01）、親 c78591f（2026-10-08）は実際の修正。）旧項目: 「森」のメタファーは、各 wiki 間の interaction (栄養循環、共生関係) まで含意するか? 現状は単に「並存」しているだけで、cross-wiki の有機的 interaction は薄い。

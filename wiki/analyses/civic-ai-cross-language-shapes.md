@@ -111,5 +111,8 @@ JA 側が将来 Civic AI を carving する際、EN の source 横展開を真�
 
 - 「source 横展開」vs「concept 縦展開」のどちらが long-term に sustainable か? source は時間と共に追加され続けるが、concept hierarchy は構造変更が稀
 - JA が将来 Civic AI を carving するとき、3 つの命名候補 (シビック AI / 公民 AI / 仁 AI) のどれを採るかで、その carving 戦略が露わになる
-- zh-tw の「關懷六力」hierarchy は、原典 (civic.ai) で Joan Tronto の care ethics framework としてどこまで articulated されているか? もし zh-tw 翻訳者が独自に individuate したとすれば、これは「translation as conceptual elaboration」という新パターン
 - 「concept hierarchy 型」と「source 集合型」の併用は可能か? 同一 wiki 内で両方やる場合の navigation 設計
+
+## Updates
+
+- 2026-11-07: Open Questions の元項目を閉じた。原典の保存本文には六つの設計原則と個別ページへのリンクがある。英語マニフェストにも六つの節があり、最初の四つを Tronto のループと明記する。子 wiki が六分割を独自に作ったという前提は不要。これは原典の構成の確認であり、枠組みの効果や Tronto 原著の独立検証ではない。（根拠: /Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-zh-tw/raw/civic-ai-2026-05/tw-index.md:46・50・52、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-en/raw/audrey-tang-civic-ai-manifesto.md:31・133・183、/Users/nishio/audrey-interview-2026/raw/civic-ai/manifesto-2bff927.md:141・155・165・175・189・193・205（上流2bff927の写し、2026-10-20取得）。）旧項目: zh-tw の「關懷六力」hierarchy は、原典 (civic.ai) で Joan Tronto の care ethics framework としてどこまで articulated されているか? もし zh-tw 翻訳者が独自に individuate したとすれば、これは「translation as conceptual elaboration」という新パターン

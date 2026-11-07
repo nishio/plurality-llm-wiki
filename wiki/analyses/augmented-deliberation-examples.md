@@ -49,5 +49,10 @@ JA は実践事例で概念を grounded させる。EN は理論枠組みで概�
 
 ## Open Questions
 
-- 「bridging algorithms」は JA で類似訳語 (ブロードリスニング とは異なる) を持つか。JA wiki が今後この技術を扱うとき、どの語彙で carve するか
+- 日本語版本文と JA wiki には「橋渡しシステム」という表現がある。bridging algorithms を JA wiki で今後独立して扱うとき、どの見出し・語彙にするかは未決。
 - 安野貴博 / 東京都知事選の事例を EN 側に逆輸入する場合、`Augmented-Deliberation` page のどこに位置づけるか — bridging algorithms の応用事例か、別カテゴリ (electoral 応用) を立てるか
+
+## Updates
+
+- 2026-11-07: Open Questions の元項目を現状更新した。日本語版本文と JA wiki に「橋渡しシステム」があることは確認できた。bridging algorithms を今後どの見出し・語彙で扱うかは未決なので、用語の存在と編集方針を分ける。（根拠: /Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-ja/raw/PLURALITY_Japanese.txt:9006、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-ja/wiki/concepts/ブロードリスニング.md:18（db3ff68、2026-05-26）。本文の既存用例の確認であり、訳語選定の新しい決定ではない。）旧項目: 「bridging algorithms」は JA で類似訳語 (ブロードリスニング とは異なる) を持つか。JA wiki が今後この技術を扱うとき、どの語彙で carve するか
+- 2026-11-07: Open Questions の元項目を現状更新した。EN の Augmented-Deliberation の Updates に安野事例があり、本書本文では Frontiers of augmented deliberation に置かれている。Codex の検証（2026-11-07）で「閉じる」から戻した: 引用箇所は事例の収録と本書内の所在を示すが、EN wiki で bridging algorithms の応用に分類するか electoral の別カテゴリを設けるかの選択は確認できない。（根拠: EN d82d60d・4470272（ともに2026-05-27）、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-en/wiki/concepts/Augmented-Deliberation.md:70・74・78。/Users/nishio/plurality/contents/english/5-4-augmented-deliberation.md:92 に選挙応用としての本文があり、git log -S「Takahiro Anno」は 1e36bbe（2024-12-11）。上流の追加日と子 wiki の取り込み日を区別する。）旧項目: 安野貴博 / 東京都知事選の事例を EN 側に逆輸入する場合、`Augmented-Deliberation` page のどこに位置づけるか — bridging algorithms の応用事例か、別カテゴリ (electoral 応用) を立てるか

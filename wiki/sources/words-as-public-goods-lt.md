@@ -102,7 +102,6 @@ sources:
 ## Open Questions
 
 - 本 LT 時点 (2024-01) から 2 年経過し、Plurality 本最新オンライン版には日本の活動が逆輸入されている (cf. [[japan-reverse-import]]: 安野貴博 2024 都知事選由来のブロードリスニング)。ただし push されているのは「活動」── 事実 (fact) なので受け取り側は単に observe すればよく、コストが低い。一方「言葉」の push が有益であるためには、push 先言語コミュニティに **対応概念がない (void である)** ことが受け取り側にとって価値の源泉になる必要があり、void を受け止め新概念として hosting するコストは少し高い。**おそらく順序は: 活動 push が先、それを既存外国語語彙で十分に articulate しきれないことが認識され、事後的に源言語の語が借入される** ── という仮説。本 wiki 森として観察を継続する価値あり。
-- 「漢字が二言語間の道になる」という観察は en ↔ ja の plurality-llm-wiki に組み込めるか? 現在の `correspondences.yaml` は en / ja の 2 column だが、zh column を追加した場合、ja-zh 対応の方が en-ja より dense になる可能性がある (本 LT の観察の検証)。
 - void を「観察された事実」として記録する仕組みは入っているが、「void であることがなぜ価値ある観察か」を追記する場所が `analyses/` には不足。納得型の void analysis を将来書く価値あり。
 
 ## Updates
@@ -201,3 +200,6 @@ LT は日本語で、日本語話者の聴衆に向けて話されている。�
 含意: 「語の輸出」は、輸出する側が自分の言語の穴も認めているときにだけ招待として届く。そうでないと、受け取り側には欠陥の指摘に聞こえる。前項の宛先の二重性と合わせると、英語話者向けには「対称性」、日本語話者向けには「自分で確かめられる意外さ」が、それぞれの入口になる。
 
 未決: Glen の詩の場面で、英語原文と中国語訳のどの行を見せるか。スライドにもトークにも具体的な行はなく、西尾の記憶に依存する。日本語版の締め (a)/(b) も前項から引き続き未決。
+
+- 2026-11-07: Open Questions の元項目を閉じた。この repo に zh-tw 列を組み込む実験は実施済み。初期 registry annotation の比較は ja–zh 39対 en–ja 23。これは登録行の比較であり、一般の言語距離や伝播コストを実証したとは扱わない。（根拠: 親 e8f7e54（2026-05-27）の correspondences.yaml への zh-tw 列追加差分と analysis の新設。wiki/analyses/kanji-as-ja-zh-bridge.md:23・31。同じ commit に質問と実装が入り、当初から実施済みだった。）旧項目: 「漢字が二言語間の道になる」という観察は en ↔ ja の plurality-llm-wiki に組み込めるか? 現在の `correspondences.yaml` は en / ja の 2 column だが、zh column を追加した場合、ja-zh 対応の方が en-ja より dense になる可能性がある (本 LT の観察の検証)。
+- 2026-11-07: Open Questions の元項目を現状更新した。納得型の分析ページの新設と、翻訳経路と native discourse を分ける方法論の記録は確認できる。Codex の検証（2026-11-07）で「閉じる」から戻した: 引用した分析は訳語・用例比較と方法論を扱うが、元項目の「void であることがなぜ価値ある観察か」の説明を補う課題まで完了したとは確認できない。ページ作成だけを元項目全体の解決とは扱わない。（根拠: 親 d8bfc6b（2026-05-29）で wiki/analyses/nattoku-translation-vs-native.md 新設。親@c78591f:wiki/sources/words-as-public-goods-lt.md:143・165 に既存 Updates がある。）旧項目: void を「観察された事実」として記録する仕組みは入っているが、「void であることがなぜ価値ある観察か」を追記する場所が `analyses/` には不足。納得型の void analysis を将来書く価値あり。

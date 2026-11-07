@@ -40,4 +40,8 @@ EN の `Technocracy` page は両方を兼ねるため、page の navigation が�
 
 - 他の `-ism / -ist` ペアに同じ split が起こりうるか? (実際の候補: `pluralism` / `pluralist` — Plurality 本では Plurality を `-ism` 化することへの賛否があり、`pluralist` 役割が存在する)
 - EN wiki に逆方向で role/ideology split を導入する価値はあるか? (たとえば `Technocrats` page を作って人物議論を分離する)
-- 中国語 / 韓国語版でも同様の split が起こるか? (一般に CJK は role noun と ideology noun を別字熟語にする傾向がある)
+- zh-tw wiki では技術官僚 / 技術專家治理、自由意志主義者 / 自由意志主義が別ページになった。韓国語でも同様の役割名 / 思想名の split が起こるかは未確認。
+
+## Updates
+
+- 2026-11-07: Open Questions の元項目を現状更新した。ZH では役割名と思想名の別ページ化が実施された。ko の比較は未実施なので、二言語をまとめて閉じない。（根拠: ZH 16398af（2026-05-28）の追加ファイル、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-zh-tw/wiki/concepts/技術官僚.md:14・25、自由意志主義者.md:14・35。ko 子 wiki はローカルに存在しない。）旧項目: 中国語 / 韓国語版でも同様の split が起こるか? (一般に CJK は role noun と ideology noun を別字熟語にする傾向がある)

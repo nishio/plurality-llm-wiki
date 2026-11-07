@@ -55,6 +55,11 @@ Plurality 本最新オンライン版には日本語コミュニティから英�
 
 ## Open Questions
 
-- 「納得」「空気」「いどばた (idobata)」「ブロードリスニング (broad listening)」のような日本語語彙のうち、英語コミュニティ側で借入が起こっているものはあるか? 「ブロードリスニング」は語彙自体が和製英語的に新造された語であり、活動と語が同時 push されている可能性あり ── 純粋な word push の事例とは扱いが異なるかもしれない。
+- 英語論考（Noema、2026-07-21）は日本の活動を Japan’s political "broad listening" movement と参照している。一方、「納得」「空気」「いどばた」の語自体の借入や、既存の英語表現 broad listening と日本の活動の関係、活動と語が push される順序は未確認。
 - 逆方向: 英語コミュニティから日本語コミュニティへの word push は cardinal な日常で起こっているが (例: 「プルラリティ」「クアドラティック投票」)、これは多数言語 → 少数言語なので非対称が逆向き。受け取り側 (日本語) は活動なしでも word を借入しやすい構造があるか? それとも同じく活動が先か?
-- 中国語 (zh) コミュニティを加えた場合、漢字共有 ([[words-as-public-goods-lt]] の論点 3) によって ja → zh の word push コストが en への push より低くなる仮説。zh column を `correspondences.yaml` に追加して観察する価値あり。
+- zh-tw 列追加と子 wiki の populate は実施済み。漢字共有により ja → zh-tw の word push コストが en への push より低くなるかは、registry の対応密度やページの存在とは別に検証が必要。
+
+## Updates
+
+- 2026-11-07: Open Questions の元項目を現状更新した。2026年の英語論考が日本の broad listening movement を明示的に参照している。日本の活動の名称として英語で使われた事実は確認できるが、nattoku 等の借入や、活動と語の push の因果順序は確認できない。（根拠: JA 63e3ec2（2026-09-24）、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-ja/wiki/concepts/ブロードリスニング.md:61・65 の Updates、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-ja/wiki/sources/reverse-alignment-noema.md:54 の原文引用。/Users/nishio/grasp-nishio/ の commit 5761c8f:LOG.md:913・915・916（2026-09-24、原文取得の作業記録）。）旧項目: 「納得」「空気」「いどばた (idobata)」「ブロードリスニング (broad listening)」のような日本語語彙のうち、英語コミュニティ側で借入が起こっているものはあるか? 「ブロードリスニング」は語彙自体が和製英語的に新造された語であり、活動と語が同時 push されている可能性あり ── 純粋な word push の事例とは扱いが異なるかもしれない。
+- 2026-11-07: Open Questions の元項目を現状更新した。zh-tw 列追加と子 wiki の populate は実施済み。annotation の密度やページの存在は比較できるが、word push のコストは測っていないため問い全体は閉じない。（根拠: 親 e8f7e54（2026-05-27、correspondences.yaml の差分）、ZH 1ed5ae5・16398af（2026-05-28）。wiki/analyses/kanji-as-ja-zh-bridge.md:23・31、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-zh-tw/wiki/log.md:54。）旧項目: 中国語 (zh) コミュニティを加えた場合、漢字共有 ([[words-as-public-goods-lt]] の論点 3) によって ja → zh の word push コストが en への push より低くなる仮説。zh column を `correspondences.yaml` に追加して観察する価値あり。

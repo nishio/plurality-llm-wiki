@@ -79,5 +79,9 @@ JA `一元論的アトム主義.md` の Open Question:
 ## Open Questions
 
 - 訳す / 残す の判断は時系列で進化するか。たとえば「クアドラティック投票」が将来「平方根投票」に置き換わる可能性はあるか。逆に「液体民主主義」がカタカナに戻る可能性は
-- 中国語版 / 韓国語版 / ドイツ語版 (zh / ko / de) でも同様の「loanword vs translation」分かれ目があるはず。多言語比較すれば、概念ごとに「翻訳しやすさ」のグラデーションが見えるかもしれない
+- zh-tw では直訳・同音異字置換・意味の最小化の比較が記録され、de では QV を quadratische Stimmabgabe と訳し Liquid Democracy を保持する例がある。ko も含めた比較で、概念ごとの「翻訳しやすさ」のグラデーションを検証できるか。
 - ブロードリスニングは JA で loanword (英語そのまま)。これは「broad listening」がまだ十分新しく日本語訳が定着していないからか、それとも意識的な loanword preservation か
+
+## Updates
+
+- 2026-11-07: Open Questions の元項目を現状更新した。ZH で三つの翻訳戦略の分析、DE で QV の翻訳語と Liquid Democracy の保持例が加わった。ko を含む比較や、翻訳しやすさのグラデーションの検証は未了。（根拠: 親 d066682（2026-05-28）、wiki/analyses/zh-tw-translation-strategies.md:15・31・40。DE 3792b69（2026-05-28）、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-de/wiki/concepts/Wahlen.md:24・43。）旧項目: 中国語版 / 韓国語版 / ドイツ語版 (zh / ko / de) でも同様の「loanword vs translation」分かれ目があるはず。多言語比較すれば、概念ごとに「翻訳しやすさ」のグラデーションが見えるかもしれない

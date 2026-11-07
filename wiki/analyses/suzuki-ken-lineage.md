@@ -35,6 +35,10 @@ EN だけを navigate する読者は、本書日本語版で Plurality に組�
 
 ## Open Questions
 
-- もし鈴木健 lineage が EN 側に逆輸入されたら、どの EN concept page が更新されるか? `Plural-Voting` の系譜記述、`Social-Markets` の貨幣設計、`Plurality` 概念定義のいずれもが影響を受けうる
 - 他の言語版 (zh, ko, etc.) も同様に「現地の lineage」を持ち込む可能性が高い。多元宇宙の概念体系は言語ごとに *increment* されていく構造になっているか
-- 「Plurality は鈴木健的なめらかさを含むのか」という問いは、JA 側の運用上 ja-distinctive な question であり EN 側からは生じにくい
+- 「Plurality は鈴木健的なめらかさを含むのか」は引き続き未決。EN の Nameraka-Society にも、Plurality の前駆・代案・補完のどれとして読むかという問いがあり、JA だけに閉じた論点ではなくなった。
+
+## Updates
+
+- 2026-11-07: Open Questions の元項目を閉じた。EN に鈴木健の系譜は実際に入り、更新されたページが特定できる。Plural-Voting/Liquid-Democracy、Social-Markets、The-Lost-Dao が更新され、Nameraka-Society と Ken-Suzuki が新設された。Plurality 定義ページそのものを鈴木の射程に合わせて変更したという証拠はない。（根拠: EN 4470272（2026-05-27）の差分と追加ファイル一覧。/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-en/wiki/concepts/Plural-Voting.md:53、Social-Markets.md:53、Nameraka-Society.md:41、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-en/wiki/entities/Ken-Suzuki.md:11。/Users/nishio/plurality/contents/english/3-3-the-lost-dao.md:153・163・171（追加を辿る git log -S は086b835、2024-12-24）。）旧項目: もし鈴木健 lineage が EN 側に逆輸入されたら、どの EN concept page が更新されるか? `Plural-Voting` の系譜記述、`Social-Markets` の貨幣設計、`Plurality` 概念定義のいずれもが影響を受けうる
+- 2026-11-07: Open Questions の元項目を現状更新した。EN にも、なめらかな社会が Plurality の前駆・代案・補完のどれかという未決の問いができている。JA だけの問いと読む前提を改める。包含の答え自体は未決。（根拠: EN 4470272（2026-05-27）、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-en/wiki/concepts/Nameraka-Society.md:67・71。）旧項目: 「Plurality は鈴木健的なめらかさを含むのか」という問いは、JA 側の運用上 ja-distinctive な question であり EN 側からは生じにくい

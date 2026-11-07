@@ -101,6 +101,10 @@ LT のテーゼは support された:
 
 ## Open Questions
 
-- `plurality-llm-wiki-zh-tw` 子 wiki を実際に populate した場合、本 annotation 由来の density 推定はどう変わるか。zh-tw コミュニティ独自の post-book 拡張 (本書中文版以降の議論) が登場すれば、zh-tw-only エントリも発生するはず
+- zh-tw 子 wiki は populate 済みで、現 registry の ja–zh-tw 39行・en–zh-tw 37行は双方の概念ページが存在する。一方、仁工智慧・關懷六力・地神など registry 未登録の zh-tw ページがある。それらの対応を検討・登録した場合、density はどう変わるか。
 - 「翻訳者 agency による経路選択」自体を別 analysis として整理する価値あり。なぜ「液体民主主義」だが「クアドラティック投票」なのか、概念ごとの選択基準
 - en-zh 経路の density (37 件) は ja-zh (39 件) とほぼ同じ。LT は「zh→ja の bridge」を主軸に論じたが、本実験は「zh が hub になり en/ja の両方を bridge する」ハブ構造を示唆する。ko 列を追加したらどうなるか
+
+## Updates
+
+- 2026-11-07: Open Questions の元項目を現状更新した。ZH 子 wiki は既に populate 済み。現 registry の ja–zh-tw 39行、en–zh-tw 37行は双方の概念ページが存在する。初期 annotation からの件数変化はこの2組ではないが、registry 未登録の ZH ページが18本あり、ZH-only を registry に反映して比較する課題は残る。未登録を言説の void と判定しない。（根拠: ZH 1ed5ae5・16398af（2026-05-28）、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-zh-tw/wiki/log.md:6・9・54・67・78（当時の作業記録）。correspondences.yaml と ZH@16398af の wiki/concepts との読み取り照合（71本中18本未登録）；現 registry の non-null 両側に実ファイルがあるかを再計数。）旧項目: `plurality-llm-wiki-zh-tw` 子 wiki を実際に populate した場合、本 annotation 由来の density 推定はどう変わるか。zh-tw コミュニティ独自の post-book 拡張 (本書中文版以降の議論) が登場すれば、zh-tw-only エントリも発生するはず

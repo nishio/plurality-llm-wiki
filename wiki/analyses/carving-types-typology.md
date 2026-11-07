@@ -177,7 +177,11 @@ zh-tw と zh-cn の差、ja の関東 vs 関西 / 標準語 vs 方言、en の B
 
 ## Open Questions
 
-- 14 analysis のうち、複数 type に該当する page はあるか? 例えば [[civic-ai-cross-language-shapes]] は Type G (ingest shape) だが、translation 経路の差 (仁工智慧 採用) という Type E 要素も含む。type は mutually exclusive ではない
 - 「同一言語内の carving 揺れ」(例: JA の「Plurality」を「プルラリティ」とも「多元性」とも表記する) は本 typology の対象になるか? 現状は cross-language carving に focus しているが、within-language carving も観察可能
 - 各 type を見つけるために最も効率的な手順は何か? (1) title level scan (Type E 発見に最強)、(2) source citation 集計 (Type I 発見に有効)、(3) body 読解比較 (Type A-D 発見に必要、コスト高)
-- 本 typology を量的に拡張 (例: 100 analysis 蓄積後) すると、新 type が emerge するか、それとも既存 type の sub-divide のみが起きるか
+- 2026-05-29 に Type N が追加された。さらに analysis を量的に拡張したとき（例: 100 本）、新 type が増えるのか、既存 type の細分化が中心になるのか。
+
+## Updates
+
+- 2026-11-07: Open Questions の元項目を閉じた。複数 type に属する実例が既に明記されている。仁工智慧のページが Type E と Type N の両方に登録され、相互排他でないことも本文に追記済み。Civic AI 形状ページの E への追加を決めたとは扱わない。（根拠: 親 e49db51（2026-05-29）の差分、wiki/analyses/carving-types-typology.md:80・87・104。）旧項目: 14 analysis のうち、複数 type に該当する page はあるか? 例えば [[civic-ai-cross-language-shapes]] は Type G (ingest shape) だが、translation 経路の差 (仁工智慧 採用) という Type E 要素も含む。type は mutually exclusive ではない
+- 2026-11-07: Open Questions の元項目を現状更新した。問いの後に Type N が追加されたため、「新 type はまだ現れていない」という読みを避ける。現在は analysis 17 本で、100 本規模の検証はしていない。（根拠: 親 e49db51（2026-05-29）、wiki/analyses/carving-types-typology.md:75。git ls-files wiki/analyses に対応する Markdown は17本。）旧項目: 本 typology を量的に拡張 (例: 100 analysis 蓄積後) すると、新 type が emerge するか、それとも既存 type の sub-divide のみが起きるか
