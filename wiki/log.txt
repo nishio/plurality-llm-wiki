@@ -3,6 +3,9 @@
 # Format: <YYYY-MM-DD HH:MM>\t<type>\t<title>
 # Regenerate: python3 scripts/refresh_logs.py
 
+2026-12-04 03:09	filing-back	lint で子 wiki への壊れた wikilink 1 件を直し、log の見出しの型を揃えた
+2026-11-07 20:30	filing-back	ページをまたいだ食い違いの監査（Codex gpt-6.1-sol、閉じる 7・現状更新 11・継続 41・人の判断待ち 8、本物 8・古い方が残っている 4・判定できない 4）
+2026-11-07 20:30	filing-back	Open Questions の現状突合（Codex gpt-6.1-sol、閉じる 7・現状更新 11・継続 41・人の判断待ち 8）
 2026-10-08 12:10	filing-back	安野事例の所在（前文ではなく本文 5-4）を [[japan-reverse-import]] で訂正
 2026-10-06 22:27	filing-back	Words as Public Goods 動画の英語版設計（対称な締め・少数言語への拡張）を [[words-as-public-goods-lt]] に追記
 2026-09-30 18:10	filing-back	Words as Public Goods LT の宛先の二重性を [[words-as-public-goods-lt]] に追記

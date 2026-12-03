@@ -45,6 +45,6 @@ sources:
 
 ## Updates
 
-- 2026-10-08: 「なぜこの観察が成立しているか」の段落を訂正。旧記述は安野の Talk to the City 事例を `日本語版刊行に寄せて` に置いていたが、事例の本体は本文 5-4 拡張熟議の末尾にある（日本語版テキストで確認）。前文で触れるのはワイルの前文②の出馬と 15 万票まで。また 5-4 の段落は英語 upstream に PR #1043 で入っており（[[pluralitybook-upstream-2024-2026]]、en 子 wiki）、「EN 側への影響可能性」の問いは、実際には英語 upstream が先に取り込み、日本語版がそれを訳した、という順序だった。
+- 2026-10-08: 「なぜこの観察が成立しているか」の段落を訂正。旧記述は安野の Talk to the City 事例を `日本語版刊行に寄せて` に置いていたが、事例の本体は本文 5-4 拡張熟議の末尾にある（日本語版テキストで確認）。前文で触れるのはワイルの前文②の出馬と 15 万票まで。また 5-4 の段落は英語 upstream に PR #1043 で入っており（[pluralitybook-upstream-2024-2026](https://github.com/nishio/plurality-llm-wiki-en/blob/main/wiki/sources/pluralitybook-upstream-2024-2026.md)、en 子 wiki。2026-12-04 lint: 親 wiki 内では解決しない wikilink だったので、他の頁と同じく子 wiki の GitHub URL にした）、「EN 側への影響可能性」の問いは、実際には英語 upstream が先に取り込み、日本語版がそれを訳した、という順序だった。
 
 - 2026-11-07: Open Questions の元項目を現状更新した。安野事例は日本語版だけでなく英語 upstream 本文にもあることが既に確かめられている。旧 PDF、英語 upstream、日本語版、JA wiki のどの版を比べるかを特定した問いにする。細部の網羅的な差分比較は未実施。（根拠: 親 c78591f（2026-10-08）、wiki/analyses/japan-reverse-import.md:48。/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-en/wiki/concepts/Augmented-Deliberation.md:74・78（4470272、2026-05-27）。/Users/nishio/plurality/contents/english/5-4-augmented-deliberation.md:92、/Users/nishio/plurality-llm-wiki/wikis/plurality-llm-wiki-ja/wiki/concepts/ブロードリスニング.md:25。）旧項目: JA wiki の `ブロードリスニング` page と、Plurality 本での `Talk to the City` の扱いに版差はあるか
